@@ -14,5 +14,6 @@ It is one of the few I have done where I am not learning something brand new in 
   *  My-Pet-Store application on Heroku - [Link](https://my-pet-store.herokuapp.com/) - User/Pass: a@test.com / ssssss
 * Features demonstrated - [Link](Currently-implemented-features)
 * Features pending - [Link](https://github.com/Mirv/pet_store_003/projects/1)
+* Features for appears pending - [Link](https://github.com/Mirv/pet_store_003/projects/2)
 
 
