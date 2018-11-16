@@ -4,6 +4,7 @@ _Under construction_
 
 User curated demo app for people seeking pets ... because who doesn't need another pet?
 
-Features demonstrated
+* Features demonstrated - [Link](Currently-implemented-features)
+* Features pending - [Link](https://github.com/Mirv/pet_store_003/projects/1)
 
 
