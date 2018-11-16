@@ -15,6 +15,6 @@ It is one of the few I have done where I am not learning something brand new in 
 * Features demonstrated - [Link](Currently-implemented-features)
 * Features pending - [Link](https://github.com/Mirv/pet_store_003/projects/1)
 * Features for appearances pending - [Link](https://github.com/Mirv/pet_store_003/projects/2)
-* Features for adding API - [Link](https://github.com/Mirv/pet_store_003/projects/3)
+* Features for adding API, adapting from demo - [Link](https://github.com/Mirv/pet_store_003/projects/3)
 
 
