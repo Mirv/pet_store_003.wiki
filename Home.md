@@ -2,9 +2,9 @@ _Under construction - [Last update](https://github.com/Mirv/pet_store_003/commit
 
 ## Welcome to the Pet Store
 
-User curated demo app for people seeking pets ... because who doesn't need another pet?
+Multi-User curated demo app for people seeking pets ... because who doesn't need another pet?
 
-I am using this app as it actually demonstrates clean code.  
+I am using this app as it actually demonstrates clean code versus some very exploratory monoliths.  
 
 Currently the users would list their email address for everyone to see, this is on the list to fix too.
 
