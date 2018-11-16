@@ -1,6 +1,3 @@
-# Currently implemented features ...
-
-
 _Note all the view code is in HAML markup language - but is served in html by the template system_
 
 - Implemented bootstrap for css styling with jquery support served by CDN - [Link](https://github.com/Mirv/pet_store_003/blob/dbe8276f629141870538f011fe251dbbc9016911/app/views/layouts/application.html.haml#L12)
