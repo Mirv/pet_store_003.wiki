@@ -8,3 +8,5 @@ _Note all the view code is in HAML markup language - but is served in html by th
 
 - Seeding & factory name generators from pre-existing gem libraries - [Link](https://github.com/Mirv/pet_store_003/blob/master/db/seeds.rb)
 - Optimizing status's via enum typing.  Pet Model - [Link](https://github.com/Mirv/pet_store_003/blob/2db934cfb9c4c0a61f498934d6b72d44426316c1/app/models/pet.rb#L2) 
+
+There is a few other things going on behind the scenes in terms of integration to 
