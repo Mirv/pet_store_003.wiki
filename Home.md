@@ -1,4 +1,4 @@
-_Under construction - [Last update](https://github.com/Mirv/pet_store_003/commits/master)_
+_Under construction - [Last commit](https://github.com/Mirv/pet_store_003/commits/master) - Last wiki edit 11/16/18 @ 16:13_
 
 ## Welcome to the Pet Store
 
