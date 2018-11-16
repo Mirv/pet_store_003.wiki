@@ -4,7 +4,7 @@ _Under construction - [Last update](https://github.com/Mirv/pet_store_003/commit
 
 Multi-User curated demo app for people seeking pets ... because who doesn't need another pet?
 
-I am using this app as it actually demonstrates clean code versus some very exploratory monoliths.  
+I am using this app as it actually demonstrates clean code versus some very exploratory monoliths, also in the last year my style has been more encapsulating things into self contained code bases to allow separation of vertical concerns.  When not on a timeline or in a team, I like to serve API rather than integrated applications to help with decoupling.  
 
 Currently the users would list their email address for everyone to see, this is on the list to fix too.
 
