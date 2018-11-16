@@ -13,7 +13,7 @@ It is one of the few I have done where I am not learning something brand new in 
 * Production demonstration 
   *  My-Pet-Store application on Heroku - [Link](https://my-pet-store.herokuapp.com/) - User/Pass: a@test.com / ssssss
   *  Features demonstrated explained & code linked - [Link](Currently-implemented-features)
-* Features for adding API, checklist mapped out for each step - adapting from demo - [Link](https://github.com/Mirv/pet_store_003/projects/3)
+* API plan, a checklist mapped out for each step - adapting from demo - [Link](https://github.com/Mirv/pet_store_003/projects/3)
 
 * Features pending - [Link](https://github.com/Mirv/pet_store_003/projects/1)
 * Features for appearances pending - [Link](https://github.com/Mirv/pet_store_003/projects/2)
