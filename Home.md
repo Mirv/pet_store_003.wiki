@@ -6,6 +6,8 @@ User curated demo app for people seeking pets ... because who doesn't need anoth
 
 I am using this app as it actually demonstrates clean code.  
 
+Currently the users would list their email address for everyone to see, this is on the list to fix too.
+
 It is one of the few I have done where I am not learning something brand new in situations for which even beginning to write some of the required tests would have held me back from learning, because I was literally learning everything about a brand new stack.
 
 * Production demonstration of the My-Pet-Store application on Heroku - [Link](https://my-pet-store.herokuapp.com/)
