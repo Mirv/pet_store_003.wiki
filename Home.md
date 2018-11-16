@@ -1,4 +1,4 @@
-_Under construction_
+_Under construction - [Last update](https://github.com/Mirv/pet_store_003/commits/master)_
 
 ## Welcome to the Pet Store
 
