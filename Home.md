@@ -1,4 +1,4 @@
-_Under construction - [Last commit](https://github.com/Mirv/pet_store_003/commits/master) - Last wiki edit 11/20/18 @ 16:42_
+_Under construction - [Last commit](https://github.com/Mirv/pet_store_003/commits/master) - Last wiki edit 11/27/18 @ 11:39_
 
 ## Welcome to the Pet Store
 
@@ -11,7 +11,7 @@ Currently the users would list their email address for everyone to see, this is 
 * Production demonstration 
   *  My-Pet-Store application on Heroku - [Link](https://my-pet-store.herokuapp.com/) - User/Pass: a@test.com / ssssss
   *  Features demonstrated explained & code linked - [Link](Currently-implemented-features)
-* API plan, a checklist mapped out for each step to drive TDD testing - adapting from demo - [Link](https://github.com/Mirv/pet_store_003/projects/3)
+* API plan, a checklist mapped out for each step to drive TDD testing - first will serve react inline to page before splitting to a stand alone delivered via cdn or app store, failing that complete javascript package - [Link](https://github.com/Mirv/pet_store_003/projects/3)
 
 * Features pending - [Link](https://github.com/Mirv/pet_store_003/projects/1)
 * Features for appearances pending - [Link](https://github.com/Mirv/pet_store_003/projects/2)
